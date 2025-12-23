@@ -1,0 +1,5 @@
+{
+  "name": "ToonGen AI",
+  "description": "An AI-powered studio to create short, silent animated cartoons from text descriptions using the latest Gemini Veo models.",
+  "requestFramePermissions": []
+}
